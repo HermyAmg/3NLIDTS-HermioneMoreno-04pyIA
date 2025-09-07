@@ -1,0 +1,11 @@
+REGISTRO #1
+Fecha: 06/09/2025 20:47:43
+Nombres: Hermione
+Apellidos: Moreno
+Edad: 18 anos
+Estatura: 1.60 metros
+Telefono: 9613341397
+Email: hermionemoreno38@unach.mx
+Genero: Femenino
+--------------------------------------------------
+
